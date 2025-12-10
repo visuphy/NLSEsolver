@@ -7,7 +7,7 @@
 
 A powerful, web-based tool for simulating optical pulse propagation in nonlinear fibers. This project solves the **Generalized Nonlinear Schrödinger Equation (GNLSE)** using the Split-Step Fourier Method (SSFM), allowing researchers and students to visualize complex nonlinear optical phenomena in real-time.
 
-![Application Screenshot](static/Screenshot.png)
+![Application Screenshot](static/Screenshot.webp)
 
 ## ✨ Features
 
